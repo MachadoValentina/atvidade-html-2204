@@ -14,5 +14,122 @@ h1{
     font-size: 48px;
     text-align: center;
     color: #880e4f;
+    margin-bottom: 10px;
+    letter-spacing: 3px;
 
+}
+h2{
+    text-align: center;
+    color: #ad1457;
+    margin-bottom: 20px;
+}
+h3, h4, h5{
+    text-align: center;
+    color: #6a1b4d;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2::after h3::after{
+    content: "";
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #d81b60;
+    margin: 8px;
+    border-radius: 5px;
+}
+p{ 
+    text-align: center;
+    margin-top: 15px;
+    font-style: italic;
+    color: #6a1b4d;
+}
+a{
+    display: inline-block;
+    background: linear-gradient(45deg, #d81b60, #ec407a);
+    color: white;
+    padding: 10px, 18px;
+    border-radius: 25px;
+    text-decoration: double;
+    font-weight: 500;
+    position: relative;
+    overflow: hidden;
+    transition: 0.3s;
+}
+img{
+    display: block;
+    margin: 25px;
+    max-width: 90%;
+    border: 6px solid white;
+    border-radius: 20px;
+    box-shadow: #d81b60;
+}
+form{background: white;
+padding: 25px;
+border-radius: 30px;
+margin-top: 30px;
+box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.1);
+text-align: left;
+}
+form h2{
+    background: linear-gradient(#d81b60, #ec407a);
+    color: white ;
+    padding: 10px;
+    border-radius: 12px;
+    text-align: center;
+}
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border: 1px solid #d81b60;
+    box-shadow: 0 0 5px rgba(216,27,96,0.4);
+}
+input[type="checkbox"]{
+    margin: 8px 5px;
+    accent-color: #d81b60;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}thead {
+    background: linear-gradient(45deg, #d81b60, #ec407a);
+    color: white;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+tbody  {
+    background: #fce4ec;
+}
+
+tfoot {
+    background: #f8bbd0;
+    font-weight: bold;
+}
+
+ol{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+}
+ol li{
+    margin-bottom: 10px;
 }
